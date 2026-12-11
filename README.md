@@ -32,6 +32,8 @@ Create your repository from this template, then rename:
 | `ModuleMeta` fields | `name="Name"` etc. | your module metadata |
 | i18n key prefixes in `Core.py` | `Name.*` | your module prefix |
 
+Alternatively, `epsdk create module -n MyModule` generates the same skeleton directly — no need to clone this template.
+
 ## Structure
 
 ```

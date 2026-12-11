@@ -32,6 +32,8 @@
 | `ModuleMeta` 字段 | `name="Name"` 等 | 你的模块元信息 |
 | `Core.py` 中的 i18n 键前缀 | `Name.*` | 你的模块前缀 |
 
+也可直接用 `epsdk create module -n MyModule` 生成同类骨架，无需克隆本模板。
+
 ## 结构
 
 ```
